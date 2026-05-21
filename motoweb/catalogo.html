@@ -2,53 +2,69 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>PyW | Catálogo</title>
-    <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="css/catalogo.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyW | Catálogo de Repuestos</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/catalogo.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://unpkg.com/react@17/umd/react.development.js" crossorigin></script>
-    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js" crossorigin></script>
-    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
 </head>
 <body data-theme="dark">
+    
+    <div class="cursor-dot"></div>
 
     <nav class="navbar" id="navbar">
-        <a href="index.html" class="logo"><i class="fas fa-motorcycle"></i> PyW</a>
+        <a href="index.html" class="logo"><i class="fas fa-motorcycle logo-icon"></i> <span class="logo-text">PyW<span class="logo-accent">.</span></span></a>
         <div class="nav-links">
             <a href="index.html">Inicio</a>
             <a href="servicios.html">Servicios</a>
             <a href="nosotros.html">Nosotros</a>
-            <a href="catalogo.html" class="active">Catálogo</a>
+            <a href="catalogo.html" class="active">Catálogo <span>PRO</span></a>
         </div>
         <div class="nav-actions">
-            <button id="theme-toggle"><i class="fas fa-sun"></i></button>
+            <button class="theme-btn" id="theme-toggle"><i class="fas fa-sun"></i></button>
             <a href="carrito.html" class="btn-cart">
-                <i class="fas fa-shopping-cart"></i> <span id="cart-count" class="badge">0</span>
+                <i class="fas fa-shopping-cart"></i> 
+                <span id="cart-count" class="badge">0</span>
             </a>
         </div>
+        <div class="nav-progress" id="nav-progress"></div>
     </nav>
 
-    <main class="container section-padding text-center" style="margin-top: 80px;">
-        <h1 class="pyw-section-title">Inventario Premium</h1>
-        <div class="title-line"></div>
+    <main class="container section text-center" style="margin-top: 60px;">
+        <div class="section-header">
+            <span class="section-tag">Inventario Premium</span>
+            <h1 class="section-title">Encuentra Tu <span class="accent-text">Repuesto</span></h1>
+            <div class="title-line"></div>
+        </div>
         
         <div class="filtros-categoria mt-4">
             <button class="btn-filtro active" data-filtro="todos">Todos</button>
             <button class="btn-filtro" data-filtro="motor">Motor</button>
             <button class="btn-filtro" data-filtro="electrico">Eléctrico</button>
             <button class="btn-filtro" data-filtro="frenos">Frenos</button>
+            <button class="btn-filtro" data-filtro="suspension">Suspensión</button>
+            <button class="btn-filtro" data-filtro="transmision">Transmisión</button>
+            <button class="btn-filtro" data-filtro="accesorios">Accesorios</button>
         </div>
 
         <div class="grid-4 mt-4" id="gridProductos">
             </div>
     </main>
 
-    <div id="tools-root"></div>
+    <button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
 
-    <script src="js/core/Product.js"></script>
-    <script src="js/core/Cart.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/catalogo.js"></script>
-    <script type="text/babel" src="js/components/Tools.jsx"></script>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 PyW Motorepuestos. Todos los derechos reservados.</p>
+                <p>Nicaragua <i class="fas fa-map-marker-alt" style="color: var(--accent);"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/core/Product.js"></script>
+    <script src="./js/core/Cart.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/catalogo.js"></script>
 </body>
 </html>
