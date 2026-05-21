@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PyW | Tu Pedido</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/carrito.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/react@17/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+</head>
+<body data-theme="dark">
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo"><i class="fas fa-motorcycle"></i> PyW</a>
+        <div class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="catalogo.html">Catálogo</a>
+        </div>
+        <div class="nav-actions">
+            <button id="theme-toggle"><i class="fas fa-sun"></i></button>
+            <a href="carrito.html" class="btn-cart active">
+                <i class="fas fa-shopping-cart"></i> <span id="cart-count" class="badge">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="container section-padding" style="margin-top: 80px;">
+        <h1 class="pyw-section-title text-center">Tu Carrito de Compras</h1>
+        <div class="title-line mb-4"></div>
+
+        <div class="carrito-container glass-card">
+            <div id="lista-carrito-page">
+                </div>
+            
+            <div class="carrito-resumen mt-4">
+                <h2>Total: <span id="total-precio-page" class="text-primary">C$ 0.00</span></h2>
+                <button class="btn-primary mt-4 w-100" id="btnProcesarPago">
+                    Procesar Pedido vía WhatsApp <i class="fab fa-whatsapp"></i>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div id="tools-root"></div>
+
+    <script src="js/core/Product.js"></script>
+    <script src="js/core/Cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/carrito.js"></script>
+    <script type="text/babel" src="js/components/Tools.jsx"></script>
+</body>
+</html>

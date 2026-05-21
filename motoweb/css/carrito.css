@@ -1,0 +1,9 @@
+/* Estilos específicos para la PÁGINA carrito.html */
+.carrito-container { width: 100%; margin: 0 auto; }
+.item-carrito-page { display: grid; grid-template-columns: 80px 1fr auto auto; gap: 20px; align-items: center; padding: 20px; border-bottom: 1px solid var(--glass-border); }
+.item-carrito-page:last-child { border-bottom: none; }
+.item-carrito-page img { width: 100%; border-radius: 8px; }
+.item-info-page h4 { margin-bottom: 5px; }
+.btn-eliminar-page { background: rgba(231, 76, 60, 0.1); color: #e74c3c; border: none; padding: 10px; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+.btn-eliminar-page:hover { background: #e74c3c; color: #fff; }
+.carrito-resumen { border-top: 2px solid var(--glass-border); padding-top: 20px; text-align: right; }

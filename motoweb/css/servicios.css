@@ -1,0 +1,6 @@
+/* Estilos específicos para servicios.html */
+.pyw-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.pyw-card-3d { background: var(--surface-color); border-radius: 16px; padding: 30px 20px; text-align: center; box-shadow: var(--shadow); border: 1px solid var(--glass-border); transition: 0.3s; }
+.pyw-card-3d:hover { transform: translateY(-10px); border-color: var(--primary); }
+.pyw-icon-wrapper { width: 70px; height: 70px; background: rgba(0, 150, 136, 0.1); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; }
+.pyw-icon-wrapper i { font-size: 1.8rem; color: var(--primary); }

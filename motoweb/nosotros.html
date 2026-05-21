@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>PyW | Nosotros</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/nosotros.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/react@17/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js" crossorigin></script>
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+</head>
+<body data-theme="dark">
+
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo"><i class="fas fa-motorcycle"></i> PyW</a>
+        <div class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="nosotros.html" class="active">Nosotros</a>
+            <a href="catalogo.html">Catálogo</a>
+        </div>
+        <div class="nav-actions">
+            <button id="theme-toggle"><i class="fas fa-sun"></i></button>
+            <a href="carrito.html" class="btn-cart">
+                <i class="fas fa-shopping-cart"></i> <span id="cart-count" class="badge">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="container section-padding text-center" style="margin-top: 80px;">
+        <h1 class="pyw-section-title">Nuestra Esencia</h1>
+        <div class="title-line"></div>
+        <p class="pyw-intro-text mt-4">De motociclistas para motociclistas.</p>
+
+        <div class="pyw-grid mt-4">
+            <div class="glass-card">
+                <i class="fas fa-bullseye text-primary" style="font-size: 2rem;"></i>
+                <h3 class="mt-4">Misión</h3>
+                <p>Proveer componentes de alta calidad asegurando el máximo rendimiento.</p>
+            </div>
+            <div class="glass-card">
+                <i class="fas fa-eye text-primary" style="font-size: 2rem;"></i>
+                <h3 class="mt-4">Visión</h3>
+                <p>Ser el distribuidor líder de repuestos a nivel regional.</p>
+            </div>
+            <div class="glass-card">
+                <i class="fas fa-gem text-primary" style="font-size: 2rem;"></i>
+                <h3 class="mt-4">Valores</h3>
+                <p>Pasión por el motor, compromiso y transparencia.</p>
+            </div>
+        </div>
+    </main>
+
+    <div id="tools-root"></div>
+
+    <script src="js/core/Product.js"></script>
+    <script src="js/core/Cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/nosotros.js"></script>
+    <script type="text/babel" src="js/components/Tools.jsx"></script>
+</body>
+</html>

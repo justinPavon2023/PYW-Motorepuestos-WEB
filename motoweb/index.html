@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PyW | Motorepuestos</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body data-theme="dark">
+
+    <!-- CURSOR PERSONALIZADO -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- PARTÍCULAS DE FONDO -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon"><i class="fas fa-motorcycle"></i></span>
+            <span class="logo-text">Py<span class="logo-accent">W</span></span>
+        </a>
+        <div class="nav-links">
+            <a href="index.html" class="active"><span>01</span> Inicio</a>
+            <a href="servicios.html"><span>02</span> Servicios</a>
+            <a href="nosotros.html"><span>03</span> Nosotros</a>
+            <a href="catalogo.html"><span>04</span> Catálogo</a>
+        </div>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-btn" title="Cambiar tema">
+                <i class="fas fa-sun"></i>
+            </button>
+            <a href="carrito.html" class="btn-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count" class="badge">0</span>
+                <span class="cart-ripple"></span>
+            </a>
+        </div>
+        <div class="nav-progress"></div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="hero">
+        <!-- VIDEO DE FONDO -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="assets/check.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+
+        <!-- GRID ANIMADO DE FONDO -->
+        <div class="hero-grid"></div>
+
+        <!-- CONTENIDO HERO -->
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Motorepuestos Premium
+            </div>
+            <h1 class="hero-title">
+                <span class="line" data-text="REVOLUCIONA">REVOLUCIONA</span>
+                <span class="line accent" data-text="TU RENDIMIENTO">TU RENDIMIENTO</span>
+            </h1>
+            <p class="hero-subtitle">Componentes originales y de alto rendimiento para tu moto. Calidad garantizada.</p>
+            <div class="hero-ctas">
+                <a href="catalogo.html" class="btn-primary magnetic">
+                    <span>Ver Catálogo</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="servicios.html" class="btn-ghost magnetic">
+                    <span>Nuestros Servicios</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num" data-target="500">0</span><span>+</span>
+                    <span class="stat-label">Productos</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="2000">0</span><span>+</span>
+                    <span class="stat-label">Clientes</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num" data-target="10">0</span><span>+</span>
+                    <span class="stat-label">Años</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCROLL INDICATOR -->
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Desplázate</span>
+        </div>
+
+        <!-- IMAGEN FLOTANTE DE MOTO -->
+        <div class="hero-floating-img">
+            <div class="glow-ring"></div>
+            <img src="assets/pyw.png" alt="PyW Logo" class="float-logo">
+        </div>
+    </header>
+
+    <!-- MARQUEE DE MARCAS -->
+    <div class="marquee-container">
+        <div class="marquee-track">
+            <span>CALIDAD PREMIUM</span>
+            <i class="fas fa-circle"></i>
+            <span>ENVÍO RÁPIDO</span>
+            <i class="fas fa-circle"></i>
+            <span>GARANTÍA TOTAL</span>
+            <i class="fas fa-circle"></i>
+            <span>REPUESTOS ORIGINALES</span>
+            <i class="fas fa-circle"></i>
+            <span>SOPORTE 24/7</span>
+            <i class="fas fa-circle"></i>
+            <span>CALIDAD PREMIUM</span>
+            <i class="fas fa-circle"></i>
+            <span>ENVÍO RÁPIDO</span>
+            <i class="fas fa-circle"></i>
+            <span>GARANTÍA TOTAL</span>
+            <i class="fas fa-circle"></i>
+            <span>REPUESTOS ORIGINALES</span>
+            <i class="fas fa-circle"></i>
+            <span>SOPORTE 24/7</span>
+            <i class="fas fa-circle"></i>
+        </div>
+    </div>
+
+    <!-- SECCIÓN CATEGORÍAS -->
+    <section class="section categories-section" id="categorias">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Explora</span>
+                <h2 class="section-title">Categorías <span class="accent-text">Destacadas</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="categories-grid reveal-stagger">
+                <div class="cat-card" data-cat="motor" style="--delay:0s">
+                    <div class="cat-bg" style="background-image:url('assets/bobina.png')"></div>
+                    <div class="cat-overlay"></div>
+                    <div class="cat-content">
+                        <div class="cat-icon"><img src="assets/bobina.png" alt="Motor"></div>
+                        <h3>Motor</h3>
+                        <span>Ver productos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <div class="cat-glow"></div>
+                </div>
+                <div class="cat-card" data-cat="frenos" style="--delay:0.1s">
+                    <div class="cat-bg" style="background-image:url('assets/discosfrenos.png')"></div>
+                    <div class="cat-overlay"></div>
+                    <div class="cat-content">
+                        <div class="cat-icon"><img src="assets/discosfrenos.png" alt="Frenos"></div>
+                        <h3>Frenos</h3>
+                        <span>Ver productos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <div class="cat-glow"></div>
+                </div>
+                <div class="cat-card" data-cat="transmision" style="--delay:0.2s">
+                    <div class="cat-bg" style="background-image:url('assets/cadena.png')"></div>
+                    <div class="cat-overlay"></div>
+                    <div class="cat-content">
+                        <div class="cat-icon"><img src="assets/cadena.png" alt="Transmisión"></div>
+                        <h3>Transmisión</h3>
+                        <span>Ver productos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <div class="cat-glow"></div>
+                </div>
+                <div class="cat-card" data-cat="electrico" style="--delay:0.3s">
+                    <div class="cat-bg" style="background-image:url('assets/CDI.png')"></div>
+                    <div class="cat-overlay"></div>
+                    <div class="cat-content">
+                        <div class="cat-icon"><img src="assets/CDI.png" alt="Eléctrico"></div>
+                        <h3>Eléctrico</h3>
+                        <span>Ver productos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <div class="cat-glow"></div>
+                </div>
+                <div class="cat-card" data-cat="suspension" style="--delay:0.4s">
+                    <div class="cat-bg" style="background-image:url('assets/amoritguadores.png')"></div>
+                    <div class="cat-overlay"></div>
+                    <div class="cat-content">
+                        <div class="cat-icon"><img src="assets/amoritguadores.png" alt="Suspensión"></div>
+                        <h3>Suspensión</h3>
+                        <span>Ver productos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <div class="cat-glow"></div>
+                </div>
+                <div class="cat-card" data-cat="rodamientos" style="--delay:0.5s">
+                    <div class="cat-bg" style="background-image:url('assets/rodamiento.png')"></div>
+                    <div class="cat-overlay"></div>
+                    <div class="cat-content">
+                        <div class="cat-icon"><img src="assets/rodamiento.png" alt="Rodamientos"></div>
+                        <h3>Rodamientos</h3>
+                        <span>Ver productos <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                    <div class="cat-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN FLASH SALES / TOP VENTAS -->
+    <section class="section flash-section" id="ofertas">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">🔥 Limitado</span>
+                <h2 class="section-title">Top Ventas & <span class="accent-text">Ofertas Flash</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <!-- COUNTDOWN -->
+            <div class="countdown-bar reveal">
+                <i class="fas fa-bolt"></i>
+                <span>Oferta termina en:</span>
+                <div class="countdown">
+                    <div class="cd-item"><span id="cd-h">00</span><label>Hrs</label></div>
+                    <span class="cd-sep">:</span>
+                    <div class="cd-item"><span id="cd-m">00</span><label>Min</label></div>
+                    <span class="cd-sep">:</span>
+                    <div class="cd-item"><span id="cd-s">00</span><label>Seg</label></div>
+                </div>
+            </div>
+            <div class="grid-4 mt-4" id="ofertas-grid"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CARACTERÍSTICAS -->
+    <section class="section features-section" id="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card reveal" style="--delay:0s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="feature-icon-bg"></div>
+                    </div>
+                    <h3>Garantía Total</h3>
+                    <p>Todos nuestros productos cuentan con garantía de calidad certificada.</p>
+                </div>
+                <div class="feature-card reveal" style="--delay:0.15s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <div class="feature-icon-bg"></div>
+                    </div>
+                    <h3>Envío Rápido</h3>
+                    <p>Entrega a domicilio en todo el país en tiempo récord.</p>
+                </div>
+                <div class="feature-card reveal" style="--delay:0.3s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-tools"></i></div>
+                        <div class="feature-icon-bg"></div>
+                    </div>
+                    <h3>Soporte Técnico</h3>
+                    <p>Asesoría personalizada por expertos en motocicletas.</p>
+                </div>
+                <div class="feature-card reveal" style="--delay:0.45s">
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon"><i class="fas fa-percent"></i></div>
+                        <div class="feature-icon-bg"></div>
+                    </div>
+                    <h3>Mejores Precios</h3>
+                    <p>Competitivos en el mercado con ofertas exclusivas para miembros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PARALLAX BANNER -->
+    <section class="parallax-banner" id="parallax-banner">
+        <div class="parallax-bg"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content reveal">
+            <h2>¿Listo para mejorar tu moto?</h2>
+            <p>Descubre cientos de repuestos originales y accesorios de alta calidad</p>
+            <a href="catalogo.html" class="btn-primary magnetic">
+                <span>Explorar Catálogo</span>
+                <i class="fas fa-rocket"></i>
+            </a>
+        </div>
+        <!-- Partículas SVG animadas -->
+        <svg class="parallax-particles" xmlns="http://www.w3.org/2000/svg">
+            <circle class="pp pp1" cx="10%" cy="30%" r="4"/>
+            <circle class="pp pp2" cx="85%" cy="20%" r="6"/>
+            <circle class="pp pp3" cx="50%" cy="80%" r="3"/>
+            <circle class="pp pp4" cx="70%" cy="60%" r="5"/>
+            <circle class="pp pp5" cx="20%" cy="70%" r="4"/>
+            <circle class="pp pp6" cx="40%" cy="15%" r="7"/>
+        </svg>
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS SLIDER -->
+    <section class="section slider-section" id="productos-slider">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Novedades</span>
+                <h2 class="section-title">Productos <span class="accent-text">Destacados</span></h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="slider-wrapper reveal">
+                <button class="slider-btn slider-prev"><i class="fas fa-chevron-left"></i></button>
+                <div class="products-slider" id="products-slider">
+                    <!-- Generado por JS -->
+                </div>
+                <button class="slider-btn slider-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="slider-dots" id="slider-dots"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN NEWSLETTER -->
+    <section class="section newsletter-section reveal" id="newsletter">
+        <div class="container">
+            <div class="newsletter-card glass-card">
+                <div class="newsletter-icon">
+                    <img src="assets/correo.mp4" alt="" style="display:none">
+                    <i class="fas fa-envelope-open-text"></i>
+                </div>
+                <div class="newsletter-content">
+                    <h2>Únete a la comunidad <span class="accent-text">PyW</span></h2>
+                    <p>Recibe ofertas exclusivas, noticias y tips de mantenimiento directo en tu correo.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="tu@correo.com" class="newsletter-input" id="nl-input">
+                        <button class="btn-primary magnetic" id="nl-btn">
+                            <span>Suscribirse</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <p class="newsletter-disclaimer"><i class="fas fa-lock"></i> Sin spam. Cancela cuando quieras.</p>
+                </div>
+                <div class="newsletter-decoration">
+                    <div class="nd-circle nd1"></div>
+                    <div class="nd-circle nd2"></div>
+                    <div class="nd-circle nd3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOAST DE NOTIFICACIÓN -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toast-msg">Producto agregado al carrito</span>
+    </div>
+
+    <!-- BOTÓN SCROLL TOP -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-motorcycle"></i> PyW
+                    </a>
+                    <p>Tu tienda de confianza para motorepuestos de calidad en Nicaragua.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="nosotros.html">Nosotros</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Categorías</h4>
+                    <a href="#">Motor</a>
+                    <a href="#">Frenos</a>
+                    <a href="#">Eléctrico</a>
+                    <a href="#">Transmisión</a>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Masaya, Nicaragua</p>
+                    <p><i class="fas fa-phone"></i> +505 1234-5678</p>
+                    <p><i class="fas fa-clock"></i> Lun-Sáb: 8am - 6pm</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PyW Motorepuestos. Todos los derechos reservados.</p>
+                <p>Hecho con <i class="fas fa-heart" style="color:var(--primary)"></i> en Nicaragua</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
